@@ -1,0 +1,1 @@
+{ "name": "cheap-scouts", "version": "0.1.0", "description": "Runs read-only search and fetch subagents on Haiku to save limits; /cheap-scouts toggles it" }

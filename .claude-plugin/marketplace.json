@@ -1,0 +1,24 @@
+{
+  "name": "claude-mods",
+  "owner": {
+    "name": "RiddellMatt"
+  },
+  "description": "Claude Code mods for running many sessions at once",
+  "plugins": [
+    {
+      "name": "session-board",
+      "source": "./session-board",
+      "description": "Side pane of your Claude Code sessions: what each is doing and which need you"
+    },
+    {
+      "name": "usage-meter",
+      "source": "./usage-meter",
+      "description": "Status line with context and rate-limit use; warns before limits bite"
+    },
+    {
+      "name": "cheap-scouts",
+      "source": "./cheap-scouts",
+      "description": "Runs read-only search and fetch subagents on Haiku to save limits"
+    }
+  ]
+}
